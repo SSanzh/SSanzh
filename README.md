@@ -1,22 +1,21 @@
-<h1 align="center">Hi 👋, I'm [Your Name]</h1>
-<h3 align="center">🚀 Passionate Developer | 💡 Problem Solver | 🌍 Tech Enthusiast</h3>
+<h1 align="center">Hi 👋, I'm Sanzhar</h1>
+<h3 align="center">🚀 Passionate Developer</h3>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 I’m currently working on **[Project Name]**
-- 🌱 I’m learning **[Tech / Skill]**
-- 💬 Ask me about **[Your skills]**
-- 📫 Reach me at: **your@email.com**
-- ⚡ Fun fact: I love [something unique]
+- 🔭 I’m currently working on **ride-hail**
+- 🌱 I’m learning **golang**
+- 📫 Reach me at: **sanjarik2000@gmail.com**
+- ⚡ Fun fact: I love theater
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,docker,git,linux" />
+  <img src="https://skillicons.dev/icons?i=golang,python,js,vue,nodejs,docker,git" />
 </p>
 
 ---
@@ -24,17 +23,16 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SSanzh&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SSanzh&layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
 ### 🏆 Achievements
 
-- 🥇 Built [X project] used by [X users]
-- 🚀 Contributed to [Open Source Project]
-- 🎯 Completed [Certification / Course]
+- 🥇 Built [VR-simulators] for [KTZH]
+- 🚀 Contributed to [ooops, not yet]
 
 ---
 
@@ -43,5 +41,4 @@
 <p>
   <a href="https://linkedin.com/in/YOUR_PROFILE">LinkedIn</a> •
   <a href="https://twitter.com/YOUR_PROFILE">Twitter</a> •
-  <a href="https://yourportfolio.com">Portfolio</a>
 </p>
